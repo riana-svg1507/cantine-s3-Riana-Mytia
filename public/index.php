@@ -45,7 +45,7 @@ Flight::route('POST /reserver', function () {
     $menu = $_POST['menu'] ?? '';
     $dateDebut = $_POST['date_debut'] ?? '';
     $dateFin = $_POST['date_fin'] ?? '';
-    $dateJour => $_POST['date_jour'] ?? '2026-03-02';
+    $dateJour = $_POST['date_jour'] ?? '2026-03-02';
 
     $message = null;
     $type = 'succes';
@@ -108,13 +108,16 @@ Flight::route('POST /reserver', function () {
 
             $message = 'R3 : La date du jour est incorrecte.';
             $type = 'erreur';
-
         } else {
+
             $dateMinimum = new DateTime($dateJour);
             $dateMinimum->modify('+2 days');
-            if($dateDebut < $dateMinimum->format('Y-m-d')) {
-                $message = 'R3 : La date de debut doit etre au moins deux jours apres la date du jour.';
+
+            if ($dateDebut < $dateMinimum->format('Y-m-d')) {
+
+                $message = 'R3 : La date de début doit être au moins deux jours après la date du jour.';
                 $type = 'erreur';
+            }
         }
     }
 
@@ -133,10 +136,11 @@ Flight::route('POST /reserver', function () {
         'saisie' => [
             'client' => $client,
             'menu' => $menu,
-            'couverts' => $couverts
+            'couverts' => $couverts,
+            'date_debut' => $dateDebut,
+            'date_fin' => $dateFin,
+            'dateJour' => $dateJour
         ],
-
-        'dateJour' => $_POST['date_jour'] ?? '2026-03-02'
     ]);
 });
 
