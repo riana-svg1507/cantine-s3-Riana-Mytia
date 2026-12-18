@@ -4,11 +4,11 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |RANAIVO TIANA Riananiaina | ETU004814 | Riananiaina RANAIVO TIANA|
+| Étudiant B |RAZAFINDRABE Bam Tsiky My Tia | ETU005006 | Mytia Bam|
 
 Adresse du dépôt public : 
-
+https://github.com/riana-svg1507/cantine-s3-Riana-Mytia.git
 ---
 
 ## Aide-mémoire
