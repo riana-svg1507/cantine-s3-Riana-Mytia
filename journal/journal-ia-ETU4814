@@ -1,0 +1,18 @@
+# Journal IA : ETU<numéro>
+
+- **Nom et prénom** : RANAIVO TIANA Riananiaina
+- **Numéro d'étudiant** : ETU4814
+
+## Usages de l'IA
+
+Une ligne par demande.
+
+| N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
+|---|---|---|---|---|---|---|
+| 1 | 18/12/2026 | ChatGPT | comment verifier qu'une variable est un entier | gardée car je comprends | N1-05 | R1 |
+| 2 | 18/12/2026|ChatGPT | fais la condition pour qu'une reservation ne depasse pas 5 jours |  gardée car je ca fonctionne| N1-12 | R2 |
+
+## Bilan personnel
+
+- Une réponse de l'IA que j'ai trouvée fausse ou incomplète, et comment je l'ai vu :
+- Une partie de mon code que je sais expliquer sans l'aide de l'IA :
