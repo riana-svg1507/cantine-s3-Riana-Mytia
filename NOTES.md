@@ -89,9 +89,10 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
+1. car ils servent principalement à aider l'utilisateur à remplir correctement le formulaire. Ils peuvent être contournés.
+Il est nécessaire de vérifier les données avec PHP avant de les enregistrer dans la base de données. Cela permet de garantir et la sécurité des données.
 1. 
 2. 
-3. 
 
 ### Niveau 2
 
