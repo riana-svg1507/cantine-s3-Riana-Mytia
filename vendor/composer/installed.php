@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'itu/cantine-tp-s3',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => 'e2a7769d1bdafa178c2f856296ef2d05b847df44',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'itu/cantine-tp-s3' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => 'e2a7769d1bdafa178c2f856296ef2d05b847df44',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
