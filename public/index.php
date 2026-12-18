@@ -8,6 +8,17 @@ use App\Database;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
+function dateValide($date)
+{
+    $dateObjet = DateTime::createFromFormat('!Y-m-d', $date);
+
+    if ($dateObjet === false) {
+        return false;
+    }
+
+    return $dateObjet->format('Y-m-d') === $date;
+}
+
 // Page d'accueil : formulaire de réservation et liste des réservations.
 Flight::route('GET /', function () {
     $pdo = Database::connexion();
@@ -32,9 +43,12 @@ Flight::route('POST /reserver', function () {
     $client = trim($_POST['client'] ?? '');
     $couverts = $_POST['couverts'] ?? '';
     $menu = $_POST['menu'] ?? '';
+    $dateDebut = $_POST['date_debut'] ?? '';
+    $dateFin = $_POST['date_fin'] ?? '';
 
     $message = null;
     $type = 'succes';
+
 
     if (strlen($client) < 1 || strlen($client) > 40) {
 
@@ -64,6 +78,30 @@ Flight::route('POST /reserver', function () {
             $type = 'erreur';
         }
     }
+    if ($message === null) {
+        if (!dateValide($dateDebut) || !dateValide($dateFin)) {
+
+            $message = 'R2 : Les dates doivent être valides.';
+            $type = 'erreur';
+        } elseif ($dateFin < $dateDebut) {
+
+            $message = 'R2 : La date de fin doit être supérieure ou égale à la date de début.';
+            $type = 'erreur';
+        } else {
+
+            $date1 = new DateTime($dateDebut);
+            $date2 = new DateTime($dateFin);
+
+            $duree = $date1->diff($date2)->days + 1;
+
+            if ($duree > 5) {
+
+                $message = 'R2 : La réservation ne peut pas dépasser 5 jours.';
+                $type = 'erreur';
+            }
+        }
+    }
+
     Flight::render('accueil', [
         'reservations' => $pdo->query(
             'SELECT * FROM reservations ORDER BY date_debut, id'

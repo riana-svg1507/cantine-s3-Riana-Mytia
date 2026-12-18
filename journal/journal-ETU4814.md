@@ -12,8 +12,8 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 18/12/2026| T1 | R1|N1-05 | |
-| | | | | |
+| 18/12/2026| T1 | R1|N1-05 | Mytia Bam, ca fonctionne |
+|18/12/2026 | T2| R2 | N1-12|Mytia Bam |
 | | | | | |
 
 ## Difficultés rencontrées
